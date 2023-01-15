@@ -12,7 +12,7 @@ Resumo e detalhes sobre a arquitetura da aplicação de compra e venda de livros
 
   A camada de apresentação (view) que é representada pelo front-end, onde será feita as interações do usuário com o aplicativo. A tecnologia utilizada será o React Native, framework de criação do Facebook. A camada de negócios, o back-end, será composto por uma API desenvolvida no framework Django e será responsável por realizar a comunicação entre o banco de dados Firebase, que realizará a persistência de dados, e o aplicativo móvel. A comunicação será feita por meio de requisições HTTP pelo envio de arquivos de texto json, JavaScript Object Notation, por se adequar melhor à framework e ser de fácil envio e baixo custo. A API será hospedada no servidor da Amazon AWS em sua versão gratuita.
 
-![arquitetura](https://user-images.githubusercontent.com/58229572/212557449-8f63a089-0854-4d1a-b3cb-c2fcd1a5c636.png)
+<center>![arquitetura](https://user-images.githubusercontent.com/58229572/212557449-8f63a089-0854-4d1a-b3cb-c2fcd1a5c636.png) </center>
 
  
 <h1 id="modulos" >Detalhamento dos Módulos</h1>
