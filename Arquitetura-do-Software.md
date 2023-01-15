@@ -40,7 +40,10 @@ O módulo da camada de negócios corresponde à classe principal de dados do pro
 E por último e não menos importante, a camada encarregada pela gravação de dados do sistema. O módulo que a compõe é o banco de dados da Google, o Firebase.
 
 <h1 id="implant" >Diagrama de Implantação</h1>
-  Quisque id diam vel quam. Vulputate odio ut enim blandit volutpat maecenas volutpat blandit aliquam. Ac feugiat sed lectus vestibulum mattis ullamcorper velit. Et malesuada fames ac turpis egestas sed. Diam in arcu cursus euismod quis viverra nibh. Felis eget nunc lobortis mattis aliquam faucibus purus in massa. Vitae tempus quam pellentesque nec nam aliquam sem.
+
+![Screenshot_7](https://user-images.githubusercontent.com/58229572/212562890-68c874a6-1061-4543-98cb-d53c0ba1f59c.png)
+
+.....
 
 <h1 id="tec" >Definição Tecnológica</h1>
 
