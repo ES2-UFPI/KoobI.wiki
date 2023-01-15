@@ -33,6 +33,12 @@ O módulo Produtos é subdivido em Adicionar produto, Fazer pedido e Feedback. �
 
 ![Screenshot_6](https://user-images.githubusercontent.com/58229572/212559484-29764b8f-a236-40bd-9528-c3681e3c6646.png)
 
+O módulo da camada de negócios corresponde à classe principal de dados do produto. Cada um deles é responsável pela lógica relacionada a essa classe específica. Todos eles fazem parte de uma estrutura lógica maior que é responsável por distribuir suas verificações e operações para os módulos apropriados e então se comunicar com a apresentação ou camada de dados ou receber resultados dos módulos.
+
+## Camada de Dados
+
+E por último e não menos importante, a camada encarregada pela gravação de dados do sistema. O módulo que a compõe é o banco de dados da Google, o Firebase.
+
 <h1 id="implant" >Diagrama de Implantação</h1>
   Quisque id diam vel quam. Vulputate odio ut enim blandit volutpat maecenas volutpat blandit aliquam. Ac feugiat sed lectus vestibulum mattis ullamcorper velit. Et malesuada fames ac turpis egestas sed. Diam in arcu cursus euismod quis viverra nibh. Felis eget nunc lobortis mattis aliquam faucibus purus in massa. Vitae tempus quam pellentesque nec nam aliquam sem.
 
