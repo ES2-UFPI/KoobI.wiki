@@ -3,7 +3,7 @@ Welcome to the KoobI wiki!
 <h1>Documentação do Projeto</h1>
 
 <ul>
-  <li><a href="https://docs.google.com/document/d/12BPeeYiOMl2QqBi2TAnuGwtCUfI62KYg/edit?usp=sharing&ouid=113583775799273551425&rtpof=true&sd=true" >Especificação de Arquitetura de Software</a></li>
+  <li><a target="_blank" href="https://docs.google.com/document/d/12BPeeYiOMl2QqBi2TAnuGwtCUfI62KYg/edit?usp=sharing&ouid=113583775799273551425&rtpof=true&sd=true" >Especificação de Arquitetura de Software</a></li>
   <li><a href="/ES2-UFPI/KoobI/wiki/Arquitetura-do-Software">Arquitetura de Software</a></li>
   <li><a href="/ES2-UFPI/KoobI/wiki/Tutoriais">Tutoriais</a></li>
 </ul>
