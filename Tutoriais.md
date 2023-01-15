@@ -3,7 +3,13 @@
 <h2>Visual Studio Code</h2>
 <img width="200px" height="200px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" /><br>
 <ul>
-  <li> O Visual Studio Code ou popularmente chamado VS Code é uma ferramenta multiuso para qualquer programador atual. Uma ferramenta de edição de código desenvolvida pela microsoft para Windows, Linux e macOS. Ele inclui uma série de funcionalidades como suporte para depuração, controle de versionamento e gerenciamento Git, suporte para linguagens como Java, Python, Javascript, C++, além de uma várias extensões que podem ser acopladas para ajudar no desenvolvimento de seus códigos. Para fazer o download para Windows, Linux ou Mac acesse o <a href="https://code.visualstudio.com/Download">link</a>.
+  <li> O Visual Studio Code ou popularmente chamado VS Code é uma ferramenta multiuso para qualquer programador atual. Uma ferramenta de edição de código desenvolvida pela microsoft para Windows, Linux e macOS. 
+  </li>
+
+  <li> Ele inclui uma série de funcionalidades como suporte para depuração, controle de versionamento e gerenciamento Git, suporte para linguagens como Java, Python, Javascript, C++, além de uma várias extensões que podem ser acopladas para ajudar no desenvolvimento de seus códigos.
+  </li>
+
+  <li> Para fazer o download para Windows, Linux ou Mac acesse o <a href="https://code.visualstudio.com/Download">link</a>.
   </li>
 </ul>
 
