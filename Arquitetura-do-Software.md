@@ -43,7 +43,7 @@ E por último e não menos importante, a camada encarregada pela gravação de d
 
 ![Screenshot_7](https://user-images.githubusercontent.com/58229572/212562890-68c874a6-1061-4543-98cb-d53c0ba1f59c.png)
 
-.....
+Na aplicação mobile, o cliente se comunicará com o servidor (REST API) através de requisições. Este servidor de aplicação está implantado em um serviço, e irá comunicar-se com o banco de dados, que deve estar separado. Assim, alterações no cliente, servidor de aplicação ou banco de dados não afetam diretamente as outras camadas citadas, desde que bem definidas as independências.
 
 <h1 id="tec" >Definição Tecnológica</h1>
 
