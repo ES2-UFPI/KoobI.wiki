@@ -7,8 +7,12 @@ Resumo e detalhes sobre a arquitetura da aplicação de compra e venda de livros
  > Ir para <a href="#tec">Definição Tecnológica</a><br>
 ***
 <h1 id="visao" >Visão Geral </h1>
-  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Sapien et ligula ullamcorper malesuada. Senectus et netus et malesuada fames ac turpis egestas. Accumsan in nisl nisi scelerisque eu ultrices vitae. Vel facilisis volutpat est velit egestas dui id ornare arcu. Tincidunt praesent semper feugiat nibh sed pulvinar proin gravida hendrerit. Et ligula ullamcorper malesuada proin libero nunc.
+  O sistema usa o padrão de arquitetura em camadas, sendo esse um padrão de fácil entendimento, implementação e baixo custo. Temos que cada camada disponibiliza uma coleção de serviços e dois conceitos importantes nesse modelo é o fluxo de cada camada, onde definimos que ela será fechada, ou seja, devem processar as requisições através de ordem hierárquica. Também temos o isolamento das camadas, ou seja, a mudança em uma camada não deve impactar outras camadas e além disso cada nível não conhece os detalhes de implementação de outra camada. No projeto temos a divisão em três camadas, sendo elas: 
+ 
 
+  A camada de apresentação (view) que é representada pelo front-end, onde será feita as interações do usuário com o aplicativo. A tecnologia utilizada será o React Native, framework de criação do Facebook. A camada de negócios, o back-end, será composto por uma API desenvolvida no framework Django e será responsável por realizar a comunicação entre o banco de dados Firebase, que realizará a persistência de dados, e o aplicativo móvel. A comunicação será feita por meio de requisições HTTP pelo envio de arquivos de texto json, JavaScript Object Notation, por se adequar melhor à framework e ser de fácil envio e baixo custo. A API será hospedada no servidor da Amazon AWS em sua versão gratuita.
+
+ 
 <h1 id="modulos" >Detalhamento dos Módulos</h1>
   Podemos definir mais detalhes sobre os módulos da arquitetura do _KoobI_ :
 <h1 id="implant" >Diagrama de Implantação</h1>
