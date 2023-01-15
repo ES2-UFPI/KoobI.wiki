@@ -1,4 +1,3 @@
-# TUTORIAIS
 <h1>Ferramentas Utilizadas</h1>
 <h2>Visual Studio Code</h2>
 <img width="200px" height="200px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" /><br>
