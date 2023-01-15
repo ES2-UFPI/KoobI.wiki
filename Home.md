@@ -5,7 +5,7 @@ Welcome to the KoobI wiki!
 <ul>
   <li><a href="https://docs.google.com/document/d/12BPeeYiOMl2QqBi2TAnuGwtCUfI62KYg/edit?usp=sharing&ouid=113583775799273551425&rtpof=true&sd=true" >Especificação de Arquitetura de Software</a></li>
   <li><a href="/Arquitetura-do-Software">Arquitetura de Software</a></li>
-  <li><a href="/Tutoriais">Arquitetura de Software</a></li>
+  <li><a href="/Tutoriais">Tutoriais</a></li>
 </ul>
 <!-- Cada grupo deverá fazer tutoriais das tecnologias que escolheram para desenvolver seu software. O objetivo desse tutorial é prover material básico necessário p/ que os membros da equipe tenham conhecimento suficiente p/ começar a desenvolver as atividades utilizando as tecnologias necessárias. São exemplos de conteúdos mínimos a serem cobertos:
 
