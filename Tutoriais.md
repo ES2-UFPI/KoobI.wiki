@@ -1,1 +1,4 @@
-a
+# TUTORIAIS
+
+* Preparando o ambiente Django
+* 
