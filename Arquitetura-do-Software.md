@@ -10,8 +10,7 @@ Resumo e detalhes sobre a arquitetura da aplicação de compra e venda de livros
   Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Sapien et ligula ullamcorper malesuada. Senectus et netus et malesuada fames ac turpis egestas. Accumsan in nisl nisi scelerisque eu ultrices vitae. Vel facilisis volutpat est velit egestas dui id ornare arcu. Tincidunt praesent semper feugiat nibh sed pulvinar proin gravida hendrerit. Et ligula ullamcorper malesuada proin libero nunc.
 
 <h1 id="modulos" >Detalhamento dos Módulos</h1>
-  Quisque id diam vel quam. Vulputate odio ut enim blandit volutpat maecenas volutpat blandit aliquam. Ac feugiat sed lectus vestibulum mattis ullamcorper velit. Et malesuada fames ac turpis egestas sed.
-
+  Podemos definir mais detalhes sobre os módulos da arquitetura do _KoobI_
 <h1 id="implant" >Diagrama de Implantação</h1>
   Quisque id diam vel quam. Vulputate odio ut enim blandit volutpat maecenas volutpat blandit aliquam. Ac feugiat sed lectus vestibulum mattis ullamcorper velit. Et malesuada fames ac turpis egestas sed. Diam in arcu cursus euismod quis viverra nibh. Felis eget nunc lobortis mattis aliquam faucibus purus in massa. Vitae tempus quam pellentesque nec nam aliquam sem.
 
