@@ -28,5 +28,6 @@
 <h2>Django</h2>
 <img width="200px" height="200px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain-wordmark.svg" /><br>
 
-* Preparando o ambiente Django
-* 
+* O Django é um framework web full stack open source (código aberto) baseado em Python, gratuito e de alto nível.
+* De modo geral, um projeto desenvolvido com o Django costuma ser dividido em pequenas aplicações compostas por um pacote Python que, por sua vez, resolve porções específicas de requisições relativas àquela aplicação.
+* [Configurando ambiente de desenvolvimento Django](https://github.com/ES2-UFPI/KoobI/wiki/Configurando-ambiente-de-desenvolvimento-Django)
