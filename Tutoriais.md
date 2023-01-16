@@ -1,4 +1,5 @@
 <h1>Ferramentas Utilizadas</h1>
+<!-- ############################################################ Limitador -->
 <h2>Visual Studio Code</h2>
 <img width="200px" height="200px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" /><br>
 <ul>
@@ -12,6 +13,8 @@
   </li>
 </ul>
 
+<!-- ############################################################ Limitador -->
+
 <h2>Node.js</h2>
 <img width="200px" height="200px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original-wordmark.svg" /><br>
 <ul>
@@ -24,6 +27,93 @@
   <li> Para o download do ambiente Node acesse o <a href="https://nodejs.org/en/">link</a>. Recomendamos a versão LTS para maior estabilidade de execução do ambiente node.
   </li>
 </ul>
+
+<!-- ############################################################ Limitador -->
+
+<h2>React</h2>
+<img width="200px" height="200px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" />
+
+<ul>
+  <li>
+O React é uma biblioteca front-end e tem como um de seus objetivos facilitar a conexão entre diferentes partes de uma página, portanto seu funcionamento acontece através do que chamamos de componentes.
+  </li>
+
+  <li>
+Para usar o React é necessário ter instalado o Node.js. Com o Node.js instalado podemos iniciar a instalação do React.
+  </li>
+
+  <li>
+Para instalar necessário abrir o prompt de comando no Windows, em seguida acessar o diretório que pretende criar o projeto com React. Após acessar o diretório utilizar o comando <code>npx create-react-app my-app</code>.
+  </li>
+
+  <li>
+O comando o "npx" é o Gerenciador de Pacotes do Node, o comando "create-react-app" indica qual pacote deve ser instalado, e o "my-app" indica o nome do projeto que pretende criar.
+  </li>
+
+  <li>
+Após instalar necessário acessar o diretório, sendo o nome do projeto, no exemplo acima "my-app". Para acessar colocar o comando "cd", em seguida o nome do projeto "my-app" <code>cd my-app</code>.
+  </li>
+
+  <li>
+Após acessar o diretório no qual foi instalado o React, para rodar o React utiliza o comando <code>npm start</code>.
+  </li>
+
+  <li>
+Após rodar o comando acima será aberto o projeto no navegador padrão definido no seu sistema operacional. Será aberto o endereço: http://localhost:3000/. Depois é só editar o seu código no editor de código de sua preferência.
+  </li>
+</ul>
+
+<!-- ############################################################ Limitador -->
+
+<h2>Expo</h2>
+<img width="300px" height="100px" src="https://miro.medium.com/max/1632/1*EKXYhntirnqHjXdTGmLXyw.png" />
+
+<ul>
+
+  <li>Expo é uma estrutura e uma plataforma para aplicações React universais. É um conjunto de ferramentas e serviços criados em torno do React Native e plataformas nativas que ajudam você a desenvolver, criar, implantar e iterar rapidamente em aplicativos iOS, Android e Web a partir da mesma base de código JavaScript/TypeScript.
+  </li>
+
+  <li>Para instalar e configurar o React Native é necessário ter o Expo instalado. Podemos fazer isso através do comando <code>npm install --global expo-cli </code>.
+  </li>
+
+</ul>
+
+<!-- ############################################################ Limitador -->
+
+<h2>React Native</h2>
+<img width="200px" height="200px" src="https://th.bing.com/th/id/R.253a3235e25bf068e290040d5ba36f13?rik=4kjqybAV5ANEqQ&pid=ImgRaw&r=0" />
+
+<ul>
+  
+  <li>O React Native é um framework de Javascript utilizado para a criação de aplicativos nativos para mobile.
+  </li>
+
+  <li>O React Native, por sua vez, utiliza o React JS para renderizar aplicações para Android e iOS. Todo código gerado nesse framework é transformado em linguagem nativa dos próprios sistemas operacionais.
+  </li>
+
+  <li>Devemos iniciar a estrutura expo com o comando na pasta do projeto <code>expo init my_project</code> com o nome da sua aplicação. Esse nome será usado para criar a pasta onde seu projeto estará. Claro, tudo isso tendo uma conta no site da <a href="https://expo.dev/">Expo</a>.
+  </li>
+
+  <li>Em seguida é seguir os passos com suas preferências de configuração e futuramente usar o comando <code>yarn start</code> pois que possível abrir IOS, android ou web a partir dele.
+  </li>
+</ul>
+
+<!-- ############################################################ Limitador -->
+
+<h2>Figma</h2>
+<img width="200px" height="200px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" />
+<ul>
+  <li> O Figma é um editor gráfico de vetor e prototipagem de projetos de design baseado principalmente no navegador web, com ferramentas offline adicionais para aplicações desktop para GNU/Linux, macOS e Windows.
+  </li>
+  <li>
+Você pode acessar o Figma e utilizado pela web através do site <a href="https://www.figma.com/">Figma</a> ou pode instalá-lo no seu computador ou celular pelo <a href="https://www.figma.com/downloads/">link</a>
+  </li>
+
+  <li>Como criar estruturas e modelos no Figma, tanto para desktop como para Android ou IOS <a href="www.youtube.com">link</a>.
+  </li>
+</ul>
+
+<!-- ############################################################ Limitador -->
 
 <h2>Django</h2>
 <img width="200px" height="200px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain-wordmark.svg" /><br>
