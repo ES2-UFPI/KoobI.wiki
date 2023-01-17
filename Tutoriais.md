@@ -109,7 +109,7 @@ Após rodar o comando acima será aberto o projeto no navegador padrão definido
 Você pode acessar o Figma e utilizado pela web através do site <a href="https://www.figma.com/">Figma</a> ou pode instalá-lo no seu computador ou celular pelo <a href="https://www.figma.com/downloads/">link</a>
   </li>
 
-  <li>Como criar estruturas e modelos no Figma, tanto para desktop como para Android ou IOS <a href="www.youtube.com">link</a>.
+  <li>Como criar estruturas e modelos no Figma, tanto para desktop como para Android ou IOS <a href="https://youtu.be/OCwM_LsWzDo">link</a>.
   </li>
 </ul>
 
