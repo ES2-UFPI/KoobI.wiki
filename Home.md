@@ -1,5 +1,14 @@
 Welcome to the KoobI wiki!
 
+<h1>Equipe</h1>
+
+<ul>
+  <li>Davi José</li>
+  <li>Rian Galatas</li>
+  <li>Ildefonso Amorim</li>
+  <li>Lucas Matos</li>
+</ul>
+
 <h1>Documentação do Projeto</h1>
 
 <ul>
