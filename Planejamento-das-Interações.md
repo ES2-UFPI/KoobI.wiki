@@ -29,3 +29,13 @@ Desenvolvedor e Avaliador | Davi José
 Desenvolvedor e Avaliador | Ildefonso Amorim
 Desenvolvedor e Avaliador | Rian Galatas
 Desenvolvedor e Avaliador | Lucas Matos
+
+<h1>História Planejamento do Sprint</h1>
+
+Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
+:-- | :-- | -- | -- | -- | --
+Blank | Blank | #1 | 7 | Blank | <ul><li>- [ ] </li></ul>
+Blank | Blank | #1 | 7 | Blank | <ul><li>- [ ] </li></ul>
+Blank | Blank | #1 | 7 | Blank | <ul><li>- [ ] </li></ul>
+Blank | Blank | #1 | 7 | Blank | <ul><li>- [ ] </li></ul>
+Blank | Blank | #1 | 7 | Blank | <ul><li>- [ ] </li></ul>
