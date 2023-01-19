@@ -34,8 +34,8 @@ Desenvolvedor e Avaliador | Lucas Matos
 
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 :-- | :-- | -- | -- | -- | --
-Blank | Blank | #1 | 7 | Blank | <ul><li>- [ ] </li></ul>
-Blank | Blank | #1 | 7 | Blank | <ul><li>- [ ] </li></ul>
-Blank | Blank | #1 | 7 | Blank | <ul><li>- [ ] </li></ul>
-Blank | Blank | #1 | 7 | Blank | <ul><li>- [ ] </li></ul>
+PB-4: Adicionar produto à venda| [Construir página de perfil de usuário](https://github.com/ES2-UFPI/KoobI/issues/3) | #3 | 7 | Blank | <ul><li>- [ ] </li></ul>
+PB-4: Adicionar produto à venda | [Implementar opção de adição de produto à venda](https://github.com/ES2-UFPI/KoobI/issues/4) | #4 | 7 | Blank | <ul><li>- [ ] </li></ul>
+PB-4: Adicionar produto à venda | [Construir página de cadastro de informações de um produto novo](https://github.com/ES2-UFPI/KoobI/issues/5) | #5 | 7 | Blank | <ul><li>- [ ] </li></ul>
+PB-4: Adicionar produto à venda | [Implementar persistência em banco de dados para cada usuário e para cada produto](https://github.com/ES2-UFPI/KoobI/issues/6) | #6 | 7 | Blank | <ul><li>- [ ] </li></ul>
 Blank | Blank | #1 | 7 | Blank | <ul><li>- [ ] </li></ul>
