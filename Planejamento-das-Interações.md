@@ -8,4 +8,24 @@
  
 Data | Versão | Descrição | Ator
  -----|--------|-----------|------
-blank | blank | blank | blank
+18/01/2023| 1.0| Sprint 1: Planejamento| Davi José
+
+<h1>1ª Iteração</h1>
+
+Descrição | Valor
+-- | -- 
+Data de início | 24/01/2023
+Data de Término | 03/01/2023
+Total de Pontos | 20
+Duração | 10 dias
+Líder | Davi José
+
+
+<h1>Papéis</h1>
+
+Papel | Nome
+-- | -- 
+Desenvolvedor e Avaliador | Davi José
+Desenvolvedor e Avaliador | Ildefonso Amorim
+Desenvolvedor e Avaliador | Rian Galatas
+Desenvolvedor e Avaliador | Lucas Matos
