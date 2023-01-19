@@ -15,7 +15,7 @@ Data | Versão | Descrição | Ator
 Descrição | Valor
 -- | -- 
 Data de início | 24/01/2023
-Data de Término | 03/01/2023
+Data de Término | 03/02/2023
 Total de Pontos | 20
 Duração | 10 dias
 Líder | Davi José
