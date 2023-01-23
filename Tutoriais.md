@@ -128,6 +128,6 @@ Você pode acessar o Figma e utilizado pela web através do site <a href="https:
 
 <img width="200px" height="200px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain-wordmark.svg" /><br>
 
-* 
-* 
+* Firebase é um modelo de serviço que provê a infraestrutura e o backend de uma aplicação, um BaaS (Backend As A Service) pertencente à Google. 
+* Com o uso de um BaaS o foco é total na construção na parte front-end da aplicação, já que será disponibilizado grande parte dos recursos de forma automatizada.
 * 
