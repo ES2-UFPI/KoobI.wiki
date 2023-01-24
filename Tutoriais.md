@@ -94,7 +94,7 @@ Após rodar o comando acima será aberto o projeto no navegador padrão definido
   <li>Devemos iniciar a estrutura expo com o comando na pasta do projeto <code>expo init my_project</code> com o nome da sua aplicação. Esse nome será usado para criar a pasta onde seu projeto estará. Claro, tudo isso tendo uma conta no site da <a href="https://expo.dev/">Expo</a>.
   </li>
 
-  <li>Em seguida é seguir os passos com suas preferências de configuração e futuramente usar o comando <code>yarn start</code> pois que possível abrir IOS, android ou web a partir dele.
+  <li>Em seguida é seguir os passos com suas preferências de configuração e futuramente usar o comando <code>yarn start</code> pois que possível abrir iOS, Android ou web a partir dele.
   </li>
 </ul>
 
