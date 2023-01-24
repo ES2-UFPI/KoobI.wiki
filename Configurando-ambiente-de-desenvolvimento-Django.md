@@ -21,6 +21,8 @@ Para instalar o "pip" em sua máquina, visite https://pip.pypa.io/en/latest/inst
 PyCharm é a principal IDE para desenvolvimento de aplicações Python do mercado. Desenvolvido pela Jetbrains, o PyCharm é multi-plataforma e possui as versões Professional e Community.
 Acesse https://www.jetbrains.com/pycharm/ e siga o padrão (next > next > finish) para instalar.
 
+[Primeiro Programa utilizando o PyCharm](https://youtu.be/ud-RYdyEPUU)
+
 ## Instalando virtualenv e virtualenvwrapper
 
 Um problema muito comum é quando precisamos usar diferentes versões da mesma biblioteca em diferentes projetos Python. A forma mais correta de resolver esse problema é criar um ambiente virtual para cada projeto.
