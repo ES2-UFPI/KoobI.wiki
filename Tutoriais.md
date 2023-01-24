@@ -47,7 +47,7 @@ Para instalar necessário abrir o prompt de comando no Windows, em seguida acess
   </li>
 
   <li>
-O comando o "npx" é o Gerenciador de Pacotes do Node, o comando "create-react-app" indica qual pacote deve ser instalado, e o "my-app" indica o nome do projeto que pretende criar.
+O comando o "npx" é o Executor de Pacotes do Node, o comando "create-react-app" indica qual pacote deve ser instalado, e o "my-app" indica o nome do projeto que pretende criar.
   </li>
 
   <li>
