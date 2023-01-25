@@ -4,7 +4,7 @@ Welcome to the KoobI wiki!
 
 <ul>
   <li>Davi José</li>
-  <li>Rian Galatas</li>
+  <li>Rian Gálatas</li>
   <li>Ildefonso Amorim</li>
   <li>Lucas Matos</li>
 </ul>
