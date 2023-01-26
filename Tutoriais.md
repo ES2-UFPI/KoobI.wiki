@@ -73,7 +73,7 @@ Após rodar o comando acima será aberto o projeto no navegador padrão definido
   <li>Expo é uma estrutura e uma plataforma para aplicações React universais. É um conjunto de ferramentas e serviços criados em torno do React Native e plataformas nativas que ajudam você a desenvolver, criar, implantar e iterar rapidamente em aplicativos iOS, Android e Web a partir da mesma base de código JavaScript/TypeScript.
   </li>
 
-  <li>Para acessar o tutorial de como criar uma aplicação em React Native com o Expo, clique <a href="https://youtu.be/niEoQ_NmLb4">aqui</a>.
+  <li>Para acessar o tutorial de como criar uma aplicação em React Native com o Expo, clique <a href="https://youtu.be/3gy4LL-VQ5I">aqui</a>.
   </li>
 
 </ul>
