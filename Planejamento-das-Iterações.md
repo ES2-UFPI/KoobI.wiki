@@ -1,16 +1,16 @@
 # Atalhos
 
-<li><a href="">1ª Iteração</a></li>
+<li><a href="first">1ª Iteração</a></li>
 <li><a href="">2ª Iteração</a></li>
 <li><a href="">3ª Iteração</a></li>
 
-<h1 id="hist">Histórico de revisões deste documento</h1>
+<h2 id="hist">Histórico de revisões deste documento</h2>
  
 Data | Versão | Descrição | Ator
  -----|--------|-----------|------
 18/01/2023| 1.0| Sprint 1: Planejamento| Davi José
 
-<h1>1ª Iteração</h1>
+<h2 id="first">1ª Iteração</h2>
 
 Descrição | Valor
 -- | -- 
@@ -21,7 +21,7 @@ Duração | 10 dias
 Líder | Davi José
 
 
-<h1>Papéis</h1>
+## Papéis
 
 Papel | Nome
 -- | -- 
@@ -30,7 +30,7 @@ Desenvolvedor e Avaliador | Ildefonso Amorim
 Desenvolvedor e Avaliador | Rian Galatas
 Desenvolvedor e Avaliador | Lucas Matos
 
-<h1>História Planejamento do Sprint</h1>
+## História Planejamento do Sprint
 
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 :-- | :-- | -- | -- | -- | --
@@ -41,3 +41,14 @@ PB-4: Adicionar produto à venda | [Implementar persistência em banco de dados 
 PB-5: Escolher um livro | [Usar página de perfil do usuário teste comprador](https://github.com/ES2-UFPI/KoobI/issues/7) | #7 | 4 | Blank | <ul><li>- [ ] </li></ul>
 PB-5: Escolher um livro | [Implementar adição ao carrinho de compras](https://github.com/ES2-UFPI/KoobI/issues/9) | #9 | 8 | Blank | <ul><li>- [ ] </li></ul>
 PB-5: Escolher um livro | [Resgatar persistência em banco de dados para cada usuário e para cada produto](https://github.com/ES2-UFPI/KoobI/issues/10) | #10 | 5 | Blank | <ul><li>- [ ] </li></ul>
+
+## Avaliação de Desempenho
+
+Membro    | Desempenho | Avaliação
+--        | --         | --
+[Davi José](https://github.com/Dex64ter)| Executou com êxito suas atividades. |1.0
+[Ildefonso Braga](https://github.com/idelidelidel) | Executou com êxito suas atividades. |1.0
+[Lucas Matos](https://github.com/lucasmatosc)|Executou com êxito suas atividades.|1.0
+[Rian Gálatas](https://github.com/rianteam22)|Executou com êxito suas atividades.| 1.0
+
+## Sprint Review
