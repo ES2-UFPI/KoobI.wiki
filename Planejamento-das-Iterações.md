@@ -52,3 +52,22 @@ Membro    | Desempenho | Avaliação
 [Rian Gálatas](https://github.com/rianteam22)|Executou com êxito suas atividades.| 1.0
 
 ## Sprint Review
+
+### Planejado
+* Adicionar produto a venda pela página do perfil.
+* Opção de escolha de produto livro pelo perfil usuário.
+
+### Implementado
+* Criação do banco de dados para persistência de dados de livros e de usuários
+* Página de perfil do usuário e opção para cadastro de livros
+
+## Sprint Retrospective
+### Problemas
+* Falta fazer a conexão com a API, requisitar e guardar os dados.
+* Algumas atividades foram subestimadas.
+* Algumas tecnologias ainda em processo de conhecimento.
+* Os pontos dados para as atividades foram um pouco mais altos devido à falta de uma definição melhor para cada atividade.
+
+### Ações
+* Melhor definição das dificuldades assim como de tempo para a realização das mesmas.
+* Fazer a conexão com API e banco de dados.
