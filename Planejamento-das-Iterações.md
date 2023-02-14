@@ -1,7 +1,7 @@
 # Atalhos
 
 <li><a href="#first">1ª Iteração</a></li>
-<li><a href="">2ª Iteração</a></li>
+<li><a href="#second">2ª Iteração</a></li>
 <li><a href="">3ª Iteração</a></li>
 
 <h2 id="hist">Histórico de revisões deste documento</h2>
@@ -9,6 +9,7 @@
 Data | Versão | Descrição | Ator
  -----|--------|-----------|------
 18/01/2023| 1.0| Sprint 1: Planejamento| Davi José
+14/02/2023| 1.0| Sprint 2 | Ildefonso Amorim
 
 <h2 id="first">1ª Iteração</h2>
 
@@ -16,7 +17,7 @@ Descrição | Valor
 -- | -- 
 Data de início | 24/01/2023
 Data de Término | 03/02/2023
-Total de Pontos | 20
+Total de Pontos | 41
 Duração | 10 dias
 Líder | Davi José
 
@@ -71,3 +72,29 @@ Membro    | Desempenho | Avaliação
 ### Ações
 * Melhor definição das dificuldades assim como de tempo para a realização das mesmas.
 * Fazer a conexão com API e banco de dados.
+
+<h2 id="second">2ª Iteração</h2>
+
+Descrição | Valor
+-- | -- 
+Data de início | 15/02/2023
+Data de Término | 25/02/2023
+Total de Pontos | x
+Duração | 10 dias
+Líder | Ildefonso Amorim
+
+## Papéis
+
+Papel | Nome
+-- | -- 
+Desenvolvedor e Avaliador | Ildefonso Amorim
+Desenvolvedor e Avaliador | Rian Galatas
+Desenvolvedor e Avaliador | Davi José
+Desenvolvedor e Avaliador | Lucas Matos
+
+## História Planejamento do Sprint
+
+Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
+:-- | :-- | -- | -- | -- | --
+PB-x:XXXX | XXXXX | XX | X | XXXXX | <ul><li>- [ ] </li></ul>
+ ... | ... | ... | ... | ... | ... 
