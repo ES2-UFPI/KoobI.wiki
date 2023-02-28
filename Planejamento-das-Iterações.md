@@ -100,12 +100,12 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 PB-5: Escolher um livro | [Implementar adição ao carrinho de compras](https://github.com/ES2-UFPI/KoobI/issues/9) | #9 | 8 | Lucas, Davi | <ul><li>- [ ] </li></ul>
 PB-4: Adicionar produto à venda | [Implementar conexão da API do banco de dados com os itens cadastrados pelos usuários](https://github.com/ES2-UFPI/KoobI/issues/15) | #15 | 3 | Ildefonso, Rian | <ul><li>- [ ] </li></ul>
 PB-4: Adicionar produto à venda | [Implementar conexão com bd para resgatar cada produto cadastrado por um usuário](https://github.com/ES2-UFPI/KoobI/issues/16) | #16 | 3 | Ildefonso, Lucas, Davi, Rian | <ul><li>- [ ] </li></ul>
-PB-6: Visita ao Catálogo | [Criação da página de catálogo](https://github.com/ES2-UFPI/KoobI/issues/17) | #17 | 5 | Davi, Lucas | <ul><li>- [ ] </li></ul>
+PB-6: Visita ao Catálogo | [Criação da página de catálogo](https://github.com/ES2-UFPI/KoobI/issues/17) | #17 | 5 | Davi, Lucas | <ul><li>- [x] </li></ul>
 PB-5: Escolher um livro | [Opção de acesso ao carrinho de compras](https://github.com/ES2-UFPI/KoobI/issues/18) | #18 | 3 | Davi, Lucas | <ul><li>- [ ] </li></ul>
 PB-6: Visita ao Catálogo | [Implementar requisição ao banco de dados dos itens vendidos para o catálogo](https://github.com/ES2-UFPI/KoobI/issues/19) | #19 | 5 | Ildefonso, Rian | <ul><li>- [ ] </li></ul>
 PB-6: Visita ao Catálogo | [Criação de links de cada elemento do catálogo para página de compra de produto](https://github.com/ES2-UFPI/KoobI/issues/20) | #20 | 4 | Davi, Lucas | <ul><li>- [ ] </li></ul>
-PB-5: Escolher um livro | [Criação de tela de compra de produto](https://github.com/ES2-UFPI/KoobI/issues/21) | #21 | 3 | Davi, Lucas | <ul><li>- [ ] </li></ul>
-PB-19: Criação de Carrinho de Compras | [Criação da página do carrinho de compras](https://github.com/ES2-UFPI/KoobI/issues/22) | #22 | 7 | Davi, Lucas | <ul><li>- [ ] </li></ul>
+PB-5: Escolher um livro | [Criação de tela de compra de produto](https://github.com/ES2-UFPI/KoobI/issues/21) | #21 | 3 | Davi, Lucas | <ul><li>- [x] </li></ul>
+PB-19: Criação de Carrinho de Compras | [Criação da página do carrinho de compras](https://github.com/ES2-UFPI/KoobI/issues/22) | #22 | 7 | Davi, Lucas | <ul><li>- [] </li></ul>
 PB-5: Escolher livro | [Criação de opção de adição ao carrinho](https://github.com/ES2-UFPI/KoobI/issues/23) | #23 | 3 | Davi, Lucas | <ul><li>- [ ] </li></ul>
 PB-18: Edição de Produto | [Implementar na página de cada produto cadastrado para venda, uma opção de edição do produto](https://github.com/ES2-UFPI/KoobI/issues/24) | #24 | 4 | Ildefonso, Lucas, Davi, Rian | <ul><li>- [ ] </li></ul>
 PB-18: Edição de Produto | [Criação de tela de edição de produto](https://github.com/ES2-UFPI/KoobI/issues/25) | #25 | 7 | Davi, Lucas | <ul><li>- [ ] </li></ul>
@@ -113,5 +113,5 @@ PB-12: Excluir produto a venda | [Implementar opção de exclusão de produto à
 PB-19: Criação de Carrinho de Compras | [Implementação de lógica de valor total da compra](https://github.com/ES2-UFPI/KoobI/issues/27) | #27 | 2 | Davi, Lucas | <ul><li>- [ ] </li></ul>
 PB-14: Excluir item do carrinho | [Implementar opção de exclusão de item do carrinho de compras de cada usuário](https://github.com/ES2-UFPI/KoobI/issues/28) | #28 | 3 | Ildefonso, Rian, Lucas, Davi | <ul><li>- [ ] </li></ul>
 PB-19: Criação de Carrinho de Compras | [Implementar persistência dos itens escolhidos pelo usuário no carrinho de compras](https://github.com/ES2-UFPI/KoobI/issues/29) | #29 | 5 | Ildefonso, Rian | <ul><li>- [ ] </li></ul>
-
+PB-19: Criação de carrinho de compras | [Implementar resgate dos carrinhos de compra](https://github.com/ES2-UFPI/KoobI/issues/32) | #32 | 5 | Idelfonso, Rian | <ul><li>- [ ] </li></ul>
 
