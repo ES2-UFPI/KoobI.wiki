@@ -80,7 +80,7 @@ Descrição | Valor
 -- | -- 
 Data de início | 15/02/2023
 Data de Término | 25/02/2023
-Total de Pontos | 68
+Total de Pontos | 73
 Duração | 10 dias
 Líder | Ildefonso Amorim
 
@@ -105,7 +105,7 @@ PB-5: Escolher um livro | [Opção de acesso ao carrinho de compras](https://git
 PB-6: Visita ao Catálogo | [Implementar requisição ao banco de dados dos itens vendidos para o catálogo](https://github.com/ES2-UFPI/KoobI/issues/19) | #19 | 5 | Ildefonso, Rian | <ul><li>- [ ] </li></ul>
 PB-6: Visita ao Catálogo | [Criação de links de cada elemento do catálogo para página de compra de produto](https://github.com/ES2-UFPI/KoobI/issues/20) | #20 | 4 | Davi, Lucas | <ul><li>- [x] </li></ul>
 PB-5: Escolher um livro | [Criação de tela de compra de produto](https://github.com/ES2-UFPI/KoobI/issues/21) | #21 | 3 | Davi, Lucas | <ul><li>- [x] </li></ul>
-PB-19: Criação de Carrinho de Compras | [Criação da página do carrinho de compras](https://github.com/ES2-UFPI/KoobI/issues/22) | #22 | 7 | Davi, Lucas | <ul><li>- [] </li></ul>
+PB-19: Criação de Carrinho de Compras | [Criação da página do carrinho de compras](https://github.com/ES2-UFPI/KoobI/issues/22) | #22 | 7 | Davi, Lucas | <ul><li>- [ ] </li></ul>
 PB-5: Escolher livro | [Criação de opção de adição ao carrinho](https://github.com/ES2-UFPI/KoobI/issues/23) | #23 | 3 | Davi, Lucas | <ul><li>- [ ] </li></ul>
 PB-18: Edição de Produto | [Implementar na página de cada produto cadastrado para venda, uma opção de edição do produto](https://github.com/ES2-UFPI/KoobI/issues/24) | #24 | 4 | Ildefonso, Lucas, Davi, Rian | <ul><li>- [ ] </li></ul>
 PB-18: Edição de Produto | [Criação de tela de edição de produto](https://github.com/ES2-UFPI/KoobI/issues/25) | #25 | 7 | Davi, Lucas | <ul><li>- [ ] </li></ul>
