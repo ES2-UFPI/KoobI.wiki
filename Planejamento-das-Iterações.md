@@ -103,7 +103,7 @@ PB-4: Adicionar produto à venda | [Implementar conexão com bd para resgatar ca
 PB-6: Visita ao Catálogo | [Criação da página de catálogo](https://github.com/ES2-UFPI/KoobI/issues/17) | #17 | 5 | Davi, Lucas | <ul><li>- [x] </li></ul>
 PB-5: Escolher um livro | [Opção de acesso ao carrinho de compras](https://github.com/ES2-UFPI/KoobI/issues/18) | #18 | 3 | Davi, Lucas | <ul><li>- [ ] </li></ul>
 PB-6: Visita ao Catálogo | [Implementar requisição ao banco de dados dos itens vendidos para o catálogo](https://github.com/ES2-UFPI/KoobI/issues/19) | #19 | 5 | Ildefonso, Rian | <ul><li>- [ ] </li></ul>
-PB-6: Visita ao Catálogo | [Criação de links de cada elemento do catálogo para página de compra de produto](https://github.com/ES2-UFPI/KoobI/issues/20) | #20 | 4 | Davi, Lucas | <ul><li>- [ ] </li></ul>
+PB-6: Visita ao Catálogo | [Criação de links de cada elemento do catálogo para página de compra de produto](https://github.com/ES2-UFPI/KoobI/issues/20) | #20 | 4 | Davi, Lucas | <ul><li>- [x] </li></ul>
 PB-5: Escolher um livro | [Criação de tela de compra de produto](https://github.com/ES2-UFPI/KoobI/issues/21) | #21 | 3 | Davi, Lucas | <ul><li>- [x] </li></ul>
 PB-19: Criação de Carrinho de Compras | [Criação da página do carrinho de compras](https://github.com/ES2-UFPI/KoobI/issues/22) | #22 | 7 | Davi, Lucas | <ul><li>- [] </li></ul>
 PB-5: Escolher livro | [Criação de opção de adição ao carrinho](https://github.com/ES2-UFPI/KoobI/issues/23) | #23 | 3 | Davi, Lucas | <ul><li>- [ ] </li></ul>
