@@ -115,3 +115,38 @@ PB-14: Excluir item do carrinho | [Implementar opção de exclusão de item do c
 PB-19: Criação de Carrinho de Compras | [Implementar persistência dos itens escolhidos pelo usuário no carrinho de compras](https://github.com/ES2-UFPI/KoobI/issues/29) | #29 | 5 | Ildefonso, Rian | <ul><li>- [ ] </li></ul>
 PB-19: Criação de carrinho de compras | [Implementar resgate dos carrinhos de compra](https://github.com/ES2-UFPI/KoobI/issues/32) | #32 | 5 | Idelfonso, Rian | <ul><li>- [ ] </li></ul>
 
+## Avaliação de Desempenho
+
+Membro    | Desempenho | Avaliação
+--        | --         | --
+[Davi José](https://github.com/Dex64ter)| Executou com êxito suas atividades e auxiliou os demais. |1.4
+[Ildefonso Braga](https://github.com/idelidelidel) | Executou com acertos e erros suas atividades. |0.8
+[Lucas Matos](https://github.com/lucasmatosc)|Executou com êxito suas atividades.|1.0
+[Rian Gálatas](https://github.com/rianteam22)|Executou com acertos e erros suas atividades.| 0.8
+
+## Sprint Review
+
+### Planejado
+* Escolher um livro.
+* Adicionar produto à venda.
+* Visita ao Catálogo e edições.
+* Criação de Carrinho de Compras.
+* Edição de Produto.
+* Excluir produto a venda.
+
+### Implementado
+* Escolher um livro.
+* Adicionar produto à venda.
+* Visita ao Catálogo.
+
+## Sprint Retrospective
+### Problemas
+* Falha na criação da Rest API, houvendo a necessidade de trocar para o SDK do firebase.
+* Foram selecionadas muitas atividades.
+* Integrante muito doente por uma semana.
+* Não foram realizado testes.
+
+### Ações
+* Criação do carrinho de compras.
+* Alimentar o banco de dados.
+* Criação de testes.
