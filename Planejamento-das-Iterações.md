@@ -81,7 +81,7 @@ Descrição | Valor
 Data de início | 15/02/2023
 Data de Término | 02/03/2023
 Total de Pontos | 73
-Duração | 10 dias
+Duração | 15 dias
 Líder | Ildefonso Amorim
 
 ## Papéis
