@@ -79,7 +79,7 @@ Membro    | Desempenho | Avaliação
 Descrição | Valor
 -- | -- 
 Data de início | 15/02/2023
-Data de Término | 25/02/2023
+Data de Término | 02/03/2023
 Total de Pontos | 73
 Duração | 10 dias
 Líder | Ildefonso Amorim
