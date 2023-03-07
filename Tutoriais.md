@@ -131,3 +131,10 @@ Você pode acessar o Figma e utilizado pela web através do site <a href="https:
 * Firebase é um modelo de serviço que provê a infraestrutura e o backend de uma aplicação, um BaaS (Backend As A Service) pertencente à Google. 
 * Com o uso de um BaaS o foco é total na construção na parte front-end da aplicação, já que será disponibilizado grande parte dos recursos de forma automatizada.
 * Para utilizar o Firebase de forma gratuita acesse o [link](https://firebase.google.com/?hl=pt)
+
+<h2>AWS</h2>
+
+<img width="200px" height="200px" src="https://athand.inf.br/wp-content/uploads/2022/02/AWS-negoio-rentavel-1024x614.png" /><br>
+
+* O AWS Elastic Beanstalk é um serviço gerenciado que facilita a implantação, gerenciamento e escalabilidade de aplicativos da web e serviços da web. Com o Elastic Beanstalk, você pode se concentrar no desenvolvimento do seu aplicativo enquanto o AWS gerencia a infraestrutura subjacente.
+* Neste [tutorial](https://www.youtube.com/watch?v=lDoON7BNilo), vamos passar pelos passos para implantar um aplicativo da web usando o AWS Elastic Beanstalk.
