@@ -183,11 +183,16 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | -- 
 PB-2: Pesquisa de Livro por Título | Implementar sistema de busca por livros cadastrados | #43 | -- | Idelfonso, Rian | <ul><li>- [ ] </li></ul>
 PB-3: Pesquisa de Usuário | Implementar sistema de busca por usuários cadastrados | #44 | -- | Idelfonso, Rian | <ul><li>- [ ] </li></ul>
-PB-11: Gerenciar Perfil | Implementar edição do perfil do usuário | #45 | -- | Davi, Lucas | <ul><li>- [ ] </li></ul>
+PB-11: Gerenciar Perfil | Implementar opção de edição do perfil do usuário | #45 | -- | Davi, Lucas | <ul><li>- [ ] </li></ul>
 PB-12: Excluir produto à venda | Permitir o usuário de excluir um item previamente cadastrado | #46 | -- | Lucas, Davi | <ul><li>- [ ] </li></ul>
-PB-19: Criação de carrinho de compras | Implementar carrinho de compras | #47 | -- | Lucas, Davi | <ul><li>- [ ] </li></ul>
 PB-14: Excluir item do carrinho | Implementar método para excluir um produto adicionado ao carrinho de compras | #48 | -- | Lucas, Davi | <ul><li>- [ ] </li></ul>
 PB-18: Edição de Produtos | Permitir o usuário editar produtos já cadastrados | #49 | -- | Lucas, Davi | <ul><li>- [ ] </li></ul>
+PB-1: Cadastro de Usuários | Criar página de cadastro de usuário | #50 | -- | Lucas, Davi | <ul><li>- [ ] </li></ul>
+PB-1: Cadastro de Usuários | Implementar persistência de dados para cada usuário | #51 | -- | Rian, Ildefonso | <ul><li>- [ ] </li></ul>
+PB-11: Gerenciar Perfil | Implementar o update no banco de dados para usuários | #52 | -- | Rian, Ildefonso | <ul><li>- [ ] </li></ul>
+PB-13: Página inicial | Criação da página inicial do aplicativo | #53 | -- | Lucas, Davi | <ul><li>- [ ] </li></ul>
+PB-13: Página inicial | Opção de submissão de informações do usuário | #54 | -- | Lucas, Davi | <ul><li>- [ ] </li></ul>
+PB-15: Autenticação de Usuário | Autenticar a entrada do usuário na aplicação com Firebase | #55 | -- | Rian, Ildefonso | <ul><li>- [ ] </li></ul>
 
 ## Avaliação de Desempenho
 
