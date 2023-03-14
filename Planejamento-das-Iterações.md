@@ -204,7 +204,8 @@ Membro    | Desempenho | Avaliação
 * Implementação do carrinho de compras.
 * Cadastro de usuários.
 * Criação de tela inicial.
-* Pesquisa(por livros e por usuários)
+* Pesquisa(por livros e por usuários).
+* Implementar testes.
 
 ### Implementado
 * ...
