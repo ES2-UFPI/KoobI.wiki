@@ -181,10 +181,10 @@ Desenvolvedor e Avaliador | Ildefonso Amorim
 
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | -- 
-PB-2: Pesquisa de Livro por Título | Implementar sistema de busca por livros cadastrados | #33 | -- | Idelfonso, Rian | <ul><li>- [ ] </li></ul>
-PB-3: Pesquisa de Usuário | Implementar sistema de busca por usuários cadastrados | #34 | -- | Idelfonso, Rian | <ul><li>- [ ] </li></ul>
-PB-11: Gerenciar Perfil | Implementar edição do perfil do usuário | #35 | -- | Davi, Lucas | <ul><li>- [ ] </li></ul>
-PB-12: Excluir produto à venda | Permitir o usuário de excluir um item previamente cadastrado | #36 | -- | Lucas, Davi | <ul><li>- [ ] </li></ul>
-PB-19: Criação de carrinho de compras | Implementar carrinho de compras | #37 | -- | Lucas, Davi | <ul><li>- [ ] </li></ul>
-PB-14: Excluir item do carrinho | Implementar método para excluir um produto adicionado ao carrinho de compras | #38 | -- | Lucas, Davi | <ul><li>- [ ] </li></ul>
-PB-18: Edição de Produtos | Permitir o usuário editar produtos já cadastrados | #39 | -- | Lucas, Davi | <ul><li>- [ ] </li></ul>
+PB-2: Pesquisa de Livro por Título | Implementar sistema de busca por livros cadastrados | #43 | -- | Idelfonso, Rian | <ul><li>- [ ] </li></ul>
+PB-3: Pesquisa de Usuário | Implementar sistema de busca por usuários cadastrados | #44 | -- | Idelfonso, Rian | <ul><li>- [ ] </li></ul>
+PB-11: Gerenciar Perfil | Implementar edição do perfil do usuário | #45 | -- | Davi, Lucas | <ul><li>- [ ] </li></ul>
+PB-12: Excluir produto à venda | Permitir o usuário de excluir um item previamente cadastrado | #46 | -- | Lucas, Davi | <ul><li>- [ ] </li></ul>
+PB-19: Criação de carrinho de compras | Implementar carrinho de compras | #47 | -- | Lucas, Davi | <ul><li>- [ ] </li></ul>
+PB-14: Excluir item do carrinho | Implementar método para excluir um produto adicionado ao carrinho de compras | #48 | -- | Lucas, Davi | <ul><li>- [ ] </li></ul>
+PB-18: Edição de Produtos | Permitir o usuário editar produtos já cadastrados | #49 | -- | Lucas, Davi | <ul><li>- [ ] </li></ul>
