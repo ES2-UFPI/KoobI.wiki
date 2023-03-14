@@ -180,6 +180,7 @@ Desenvolvedor e Avaliador | Ildefonso Amorim
 ## História Planejamento do Sprint
 
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
+-- | -- | -- | -- | -- | -- 
 PB-2: Pesquisa de Livro por Título | Implementar sistema de busca por livros cadastrados | #33 | -- | Idelfonso, Rian | <ul><li>- [ ] </li></ul>
 PB-3: Pesquisa de Usuário | Implementar sistema de busca por usuários cadastrados | #34 | -- | Idelfonso, Rian | <ul><li>- [ ] </li></ul>
 PB-11: Gerenciar Perfil | Implementar edição do perfil do usuário | #35 | -- | Davi, Lucas | <ul><li>- [ ] </li></ul>
