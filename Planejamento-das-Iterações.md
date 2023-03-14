@@ -188,3 +188,24 @@ PB-12: Excluir produto à venda | Permitir o usuário de excluir um item previam
 PB-19: Criação de carrinho de compras | Implementar carrinho de compras | #47 | -- | Lucas, Davi | <ul><li>- [ ] </li></ul>
 PB-14: Excluir item do carrinho | Implementar método para excluir um produto adicionado ao carrinho de compras | #48 | -- | Lucas, Davi | <ul><li>- [ ] </li></ul>
 PB-18: Edição de Produtos | Permitir o usuário editar produtos já cadastrados | #49 | -- | Lucas, Davi | <ul><li>- [ ] </li></ul>
+
+## Avaliação de Desempenho
+
+Membro    | Desempenho | Avaliação
+--        | --         | --
+[Davi José](https://github.com/Dex64ter)| -- | --
+[Ildefonso Braga](https://github.com/idelidelidel) | -- | --
+[Lucas Matos](https://github.com/lucasmatosc)| -- | --
+[Rian Gálatas](https://github.com/rianteam22)| -- | --
+
+## Sprint Review
+
+### Planejado
+* Implementação do carrinho de compras.
+* Cadastro de usuários.
+* Criação de tela inicial.
+* Pesquisa(por livros e por usuários)
+
+### Implementado
+* ...
+* ...
