@@ -237,4 +237,4 @@ Membro    | Refactor realizado
 
 ## Padrões de Projeto
 
-    O padrão de projeto BlackBoard foi utilizado em praticamente toda a aplicação, visto que precisamos usar o ID gerado para cada usuário em quase todas as outras telas, e a geração do ID de cada usuário não era definida pelas outras telas que o iriam utilizar em seus métodos, entretanto, esses métodos deveriam estar adequados ao tipo do ID para que ele fosse manipulado corretamente.
+  O padrão de projeto BlackBoard foi utilizado em praticamente toda a aplicação, visto que precisamos usar o ID gerado para cada usuário em quase todas as outras telas, e a geração do ID de cada usuário não era definida pelas outras telas que o iriam utilizar em seus métodos, entretanto, esses métodos deveriam estar adequados ao tipo do ID para que ele fosse manipulado corretamente.
