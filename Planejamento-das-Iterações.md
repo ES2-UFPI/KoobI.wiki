@@ -212,8 +212,6 @@ Membro    | Desempenho | Avaliação
 * Cadastro de usuários
 * Criação de tela inicial(tela de login)
 * Pesquisa(por livros)
-* ... 
-* ...
 
 ## Sprint Retrospective
 ### Problemas
