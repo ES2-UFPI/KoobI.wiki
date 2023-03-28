@@ -224,3 +224,17 @@ Membro    | Issue | Teste realizado
 [Ildefonso Braga](https://github.com/idelidelidel) | -- | --
 [Lucas Matos](https://github.com/lucasmatosc)| #49, #50 | Teste de persistência de foto de perfil do usuário, Teste da página de login do aplicativo
 [Rian Gálatas](https://github.com/rianteam22)| #51 | Teste e implementação da autenticação do usuário ao efetuar o login
+
+
+## Refactoring
+
+Membro    | Refactor realizado
+--        | --   
+[Davi José](https://github.com/Dex64ter)| Renomeação
+[Ildefonso Braga](https://github.com/idelidelidel) | --
+[Lucas Matos](https://github.com/lucasmatosc)| Extração de métodos
+[Rian Gálatas](https://github.com/rianteam22)| Pull up Method
+
+## Padrões de Projeto
+
+O padrão de projeto BlackBoard foi utilizado em praticamente toda a aplicação, visto que precisamos usar o ID gerado para cada usuário em quase todas as outras telas, e a geração do ID de cada usuário não era definida pelas outras telas que o iriam utilizar em seus métodos, entretanto, esses métodos deveriam estar adequados ao tipo do ID para que ele fosse manipulado corretamente.
