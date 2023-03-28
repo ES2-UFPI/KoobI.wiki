@@ -215,6 +215,11 @@ Membro    | Desempenho | Avaliação
 * ... 
 * ...
 
+## Sprint Retrospective
+### Problemas
+* Má distribuição do tempo.
+* Má distribuição das tarefas entre os integrantes do grupo.
+* Não foram realizado testes com Jest.
 
 ## Testes
 
