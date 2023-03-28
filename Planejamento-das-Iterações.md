@@ -194,10 +194,10 @@ PB-15: Autenticação de Usuário | Autenticar a entrada do usuário na aplicaç
 
 Membro    | Desempenho | Avaliação
 --        | --         | --
-[Davi José](https://github.com/Dex64ter)| -- | --
-[Ildefonso Braga](https://github.com/idelidelidel) | -- | --
-[Lucas Matos](https://github.com/lucasmatosc)| -- | --
-[Rian Gálatas](https://github.com/rianteam22)| -- | --
+[Davi José](https://github.com/Dex64ter)| Conseguiu cumprir o que foi planejado | 1,3
+[Ildefonso Braga](https://github.com/idelidelidel) | Não colaborou com o andamento do projeto | 0,3
+[Lucas Matos](https://github.com/lucasmatosc)| Conseguiu cumprir o que foi planejado | 1,2
+[Rian Gálatas](https://github.com/rianteam22)| Conseguiu cumprir o que foi planejado | 1,2
 
 ## Sprint Review
 
@@ -209,5 +209,8 @@ Membro    | Desempenho | Avaliação
 * Implementar testes.
 
 ### Implementado
-* ...
+* Cadastro de usuários
+* Criação de tela inicial(tela de login)
+* Pesquisa(por livros)
+* ... 
 * ...
