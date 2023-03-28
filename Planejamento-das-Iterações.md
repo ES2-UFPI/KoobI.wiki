@@ -231,12 +231,12 @@ Membro    | Issue | Teste realizado
 
 ## Refactoring
 
-Membro    | Refactor realizado
---        | --   
-[Davi José](https://github.com/Dex64ter)| Renomeação
-[Ildefonso Braga](https://github.com/idelidelidel) | --
-[Lucas Matos](https://github.com/lucasmatosc)| Extração de métodos
-[Rian Gálatas](https://github.com/rianteam22)| Pull up Method
+Membro    | Refactor realizado | Issue
+--        | --  | --   
+[Davi José](https://github.com/Dex64ter)| Renomeação | #45 Gerenciar Perfil
+[Ildefonso Braga](https://github.com/idelidelidel) | -- | --
+[Lucas Matos](https://github.com/lucasmatosc)| Extração de métodos | #48 Criar página de cadastro de usuários
+[Rian Gálatas](https://github.com/rianteam22)| Pull up Method | #49 Implementação da persistência de dados de cada usuário
 
 ## Padrões de Projeto
 
