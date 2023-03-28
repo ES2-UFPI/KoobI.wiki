@@ -216,7 +216,7 @@ Membro    | Desempenho | Avaliação
 * ...
 
 
-## Avaliação de Desempenho
+## Testes
 
 Membro    | Issue | Teste realizado
 --        | --         | --
