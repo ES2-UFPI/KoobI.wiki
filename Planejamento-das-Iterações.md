@@ -214,3 +214,13 @@ Membro    | Desempenho | Avaliação
 * Pesquisa(por livros)
 * ... 
 * ...
+
+
+## Avaliação de Desempenho
+
+Membro    | Issue | Teste realizado
+--        | --         | --
+[Davi José](https://github.com/Dex64ter)| #25 | Teste de edição de produto já cadastrado
+[Ildefonso Braga](https://github.com/idelidelidel) | -- | --
+[Lucas Matos](https://github.com/lucasmatosc)| #49, #50 | Teste de persistência de foto de perfil do usuário, Teste da página de login do aplicativo
+[Rian Gálatas](https://github.com/rianteam22)| #51 | Teste e implementação da autenticação do usuário ao efetuar o login
